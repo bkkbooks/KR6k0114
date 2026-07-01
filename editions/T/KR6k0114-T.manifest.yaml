@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6k0114/T/v1
+canonical_location: https://kanripo.org/bkk/KR6k0114/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說舍利弗悔過經
+  identifiers:
+    krp: KR6k0114
+    cbeta: T24n1492
+    cbeta_old_id: T24n1492
+    authorityid: CA0002926
+    json_key: T1492
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T24/T24n1492.xml
+    old_id: T24n1492
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0114_000-T.yaml, hash: 'sha256:f854fd8c804d1279b37c8c8a09478775395a41ef8fb86fb3fa92d1f4eedc090f'}
+  - {seq: 1, filename: KR6k0114_001-T.yaml, hash: 'sha256:e46667b952c081ee7d16f6d7da65960006a678c3c4e9bddb7c5e047e04377fa8'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0114_000-T.markers.yaml, hash: 'sha256:effbe3f935139ab2c9913177c375827682213cb624df9050dca679706e060952'}
+  - {seq: 1, role: markers, filename: assets/KR6k0114_001-T.markers.yaml, hash: 'sha256:78760e988af4d6e0a8e3c569496d60c25730465e7f48097cdd8958ffbc038b65'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0114_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2017
+  label: 佛說舍利弗悔過經
+  type: juan
+  level: 1
+hash: sha256:ea9ab87f48e37e6024bb316c37aeef0bef244feca084ac8650793e5cca4ad403

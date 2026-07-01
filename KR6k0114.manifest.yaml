@@ -1,0 +1,57 @@
+canonical_identifier: bkk:krp/KR6k0114/v1
+canonical_location: https://kanripo.org/bkk/KR6k0114/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說舍利弗悔過經
+  identifiers:
+    alt_id:
+    - T24n1492
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T24/T24n1492.xml
+    old_id: T24n1492
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: 磧-CB
+  label: 磧-CB
+  source_xml_id: wit5
+- short: 麗-CB
+  label: 麗-CB
+  source_xml_id: wit6
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0114_000.yaml, hash: 'sha256:f854fd8c804d1279b37c8c8a09478775395a41ef8fb86fb3fa92d1f4eedc090f'}
+  - {seq: 1, filename: KR6k0114_001.yaml, hash: 'sha256:b8ea836a1f6cddf7b0aae53fc0413d3cb88e6ba06068188218fc3ca441c00405'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6k0114_001.markers.yaml, hash: 'sha256:5a2c192623e4f9e0575aac3cca8dab1d355a926b47c0e1b3fd1ffb213fea1e4c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0114_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2017
+  label: 佛說舍利弗悔過經
+  type: juan
+  level: 1
+hash: sha256:ce53f552af8d79dc64b6c7d07fb8ba5621d1ea77d76c8f3cd1f81f1e60b2d71e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

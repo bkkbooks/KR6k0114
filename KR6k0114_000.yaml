@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6k0114/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說舍利弗悔過經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T24/T24n1492.xml
+    old_id: T24n1492
+hash: sha256:f854fd8c804d1279b37c8c8a09478775395a41ef8fb86fb3fa92d1f4eedc090f
