@@ -37,9 +37,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0114_000.yaml, hash: 'sha256:f854fd8c804d1279b37c8c8a09478775395a41ef8fb86fb3fa92d1f4eedc090f'}
-  - {seq: 1, filename: KR6k0114_001.yaml, hash: 'sha256:b8ea836a1f6cddf7b0aae53fc0413d3cb88e6ba06068188218fc3ca441c00405'}
+  - {seq: 1, filename: KR6k0114_001.yaml, hash: 'sha256:e46667b952c081ee7d16f6d7da65960006a678c3c4e9bddb7c5e047e04377fa8'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6k0114_001.markers.yaml, hash: 'sha256:5a2c192623e4f9e0575aac3cca8dab1d355a926b47c0e1b3fd1ffb213fea1e4c'}
+  - {seq: 0, role: markers, filename: assets/KR6k0114_000.markers.yaml, hash: 'sha256:66d20d2b1d52bb26d5ccd2ca30a4bba6826cbd0f0703e82d4ca80ed45c2ae127'}
+  - {seq: 1, role: markers, filename: assets/KR6k0114_001.markers.yaml, hash: 'sha256:41a8d083617af2e706e12623cabc5271f7a5197cdd2855454ee1152ee8aa3dff'}
 table_of_contents:
 - ref:
     seq: 1
@@ -51,7 +52,4 @@ table_of_contents:
   label: 佛說舍利弗悔過經
   type: juan
   level: 1
-hash: sha256:ce53f552af8d79dc64b6c7d07fb8ba5621d1ea77d76c8f3cd1f81f1e60b2d71e
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:6aa3da936817855097b8da88462e5e4bada3c4f4b2d11cbb2a9d359e187b1954
