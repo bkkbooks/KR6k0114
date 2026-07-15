@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0114/v1
 canonical_location: https://kanripo.org/bkk/KR6k0114/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說舍利弗悔過經
   identifiers:
@@ -37,10 +37,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0114_000.yaml, hash: 'sha256:f854fd8c804d1279b37c8c8a09478775395a41ef8fb86fb3fa92d1f4eedc090f'}
-  - {seq: 1, filename: KR6k0114_001.yaml, hash: 'sha256:e46667b952c081ee7d16f6d7da65960006a678c3c4e9bddb7c5e047e04377fa8'}
+  - {seq: 1, filename: KR6k0114_001.yaml, hash: 'sha256:aac7790789cd2211c6ed064846458d69b67675021f320af768b01fab34775d9a'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6k0114_000.markers.yaml, hash: 'sha256:66d20d2b1d52bb26d5ccd2ca30a4bba6826cbd0f0703e82d4ca80ed45c2ae127'}
-  - {seq: 1, role: markers, filename: assets/KR6k0114_001.markers.yaml, hash: 'sha256:41a8d083617af2e706e12623cabc5271f7a5197cdd2855454ee1152ee8aa3dff'}
+  - {seq: 1, role: markers, filename: assets/KR6k0114_001.markers.yaml, hash: 'sha256:fdc21d573f97daf07daf4c2081498759cc74516a3c562c879b4286697364d343'}
 table_of_contents:
 - ref:
     seq: 1
@@ -52,4 +52,7 @@ table_of_contents:
   label: 佛說舍利弗悔過經
   type: juan
   level: 1
-hash: sha256:6aa3da936817855097b8da88462e5e4bada3c4f4b2d11cbb2a9d359e187b1954
+hash: sha256:fb52d73ed3922f47269db6202cc9cc9422b2831c156444868dd41b71119ee88a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
